@@ -1,1 +1,1 @@
-Placeholder
+To see instructor feedback, switch to branch `feedback` and run the command `rake notes:custom ANNOTATION=NOTE`.
