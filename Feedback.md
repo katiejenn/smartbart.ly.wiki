@@ -1,1 +1,1 @@
-To see instructor feedback, switch to branch `feedback` and run the command `rake notes:custom ANNOTATION=NOTE`.
+To see instructor feedback, switch to branch `feedback` (pull request pending) and run the command `rake notes:custom ANNOTATION=NOTE`.
